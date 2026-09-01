@@ -1,3 +1,4 @@
+<img src="File-Remover.svg" alt="File-Remover" width="120">
 # File-Cleaner
 Scans files in a local folder, fetches a JSON list of filenames from a remote URL, and deletes files that exist locally but are missing from the remote list.
 ## Usage
